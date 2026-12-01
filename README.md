@@ -14,6 +14,7 @@ Unlike selecting a single shape before reconstruction, EPR retains all five crac
 
 This repository provides a concise subset of the model architecture, physics residual loss, and simulation pretraining loop:
 
+- [`data/README.md`](data/README.md) — Dataset structure and data access contact.
 - [`src/pfl/models/cnn.py`](src/pfl/models/cnn.py) — `MultitaskCNN` (111,220 parameters: 3-block CNN backbone, 5-class classification head, and $5 \times 3$ per-class $(W, L, D)$ regression head).
 - [`src/pfl/losses/physics.py`](src/pfl/losses/physics.py) — Normalized physics residual (`normalised_residual`) and Expected Physics Residual (`expected_residual_loss`).
 - [`src/pfl/semisup.py`](src/pfl/semisup.py) — Simulation pretraining pipeline (`train_sim`) for `sup`, `pseudo`, `pinn_legacy`, `pinn` (EPR), and `pinn_aug` (EPR-Aug).
